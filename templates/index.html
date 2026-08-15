@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+        AgroVision | Sistema de Diagnóstico
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}"
+    >
+
+</head>
+
+<body>
+
+    <!-- =========================================
+         BARRA SUPERIOR
+    ========================================== -->
+
+    <header class="topbar">
+
+        <div class="brand">
+
+            <div class="brand-symbol">
+                AI
+            </div>
+
+            <div class="brand-text">
+
+                <span class="brand-title">
+                    AGROVISION
+                </span>
+
+                <span class="brand-subtitle">
+                    INTELLIGENT DIAGNOSTICS
+                </span>
+
+            </div>
+
+        </div>
+
+
+        
+
+    </header>
+
+
+    <!-- =========================================
+         CONTENIDO
+    ========================================== -->
+
+    <main class="dashboard">
+
+
+        <!-- =====================================
+             COLUMNA IZQUIERDA
+        ====================================== -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-title">
+                CULTIVOS SOPORTADOS
+            </div>
+
+
+            <div class="crop-list">
+
+                <div class="crop-item">
+
+                    <span class="crop-icon">
+                        🌽
+                    </span>
+
+                    <div>
+                        <strong>
+                            MAÍZ
+                        </strong>
+
+                        <small>
+                            4 categorías
+                        </small>
+                    </div>
+
+                </div>
+
+
+                <div class="crop-item">
+
+                    <span class="crop-icon">
+                        🧅
+                    </span>
+
+                    <div>
+                        <strong>
+                            CEBOLLA
+                        </strong>
+
+                        <small>
+                            4 categorías
+                        </small>
+                    </div>
+
+                </div>
+
+
+                <div class="crop-item">
+
+                    <span class="crop-icon">
+                        🥒
+                    </span>
+
+                    <div>
+                        <strong>
+                            PEPINO
+                        </strong>
+
+                        <small>
+                            7 categorías
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="crop-item">
+
+                    <span class="crop-icon">
+                        🍅
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            TOMATE
+                        </strong>
+
+                        <small>
+                            7 categorías
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="sidebar-divider"></div>
+
+
+            <div class="model-info">
+
+                <span class="model-label">
+                    MODELO
+                </span>
+
+                <strong>
+                    MobileNetV3 Small
+                </strong>
+
+                <span>
+                    Clasificación mediante
+                    redes neuronales convolucionales
+                </span>
+
+            </div>
+
+
+            <div class="sidebar-footer">
+
+                <span>
+                    AI AGRICULTURE SYSTEM
+                </span>
+
+                <span>
+                    v1.0
+                </span>
+
+            </div>
+
+        </aside>
+
+
+        <!-- =====================================
+             PANEL PRINCIPAL
+        ====================================== -->
+
+        <section class="workspace">
+
+
+            <!-- CABECERA -->
+
+            <div class="workspace-header">
+
+                <div>
+
+                    
+
+                    <h1>
+                        Diagnóstico de cultivo
+                    </h1>
+
+                    <p>
+                        Analiza una imagen de la hoja
+                        para identificar posibles
+                        enfermedades o condiciones
+                        saludables.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================
+                 PANEL DE CARGA
+            ================================== -->
+
+            <section class="scanner-panel">
+
+                <div class="panel-header">
+
+                    <span>
+                        IMAGE ANALYSIS
+                    </span>
+
+                    <span class="panel-number">
+                        01
+                    </span>
+
+                </div>
+
+
+                <label
+                    for="imagen"
+                    class="drop-zone"
+                    id="uploadArea"
+                >
+
+                    <div class="drop-icon">
+                        +
+                    </div>
+
+                    <h2>
+                        CARGAR IMAGEN
+                    </h2>
+
+                    <p>
+                        Selecciona una fotografía
+                        de una hoja de cultivo
+                    </p>
+
+                    <span class="format-info">
+                        JPG / JPEG / PNG
+                    </span>
+
+                    <span class="browse-button">
+                        EXAMINAR ARCHIVO
+                    </span>
+
+                </label>
+
+
+                <input
+                    type="file"
+                    id="imagen"
+                    name="imagen"
+                    accept="image/png,image/jpeg,image/jpg"
+                >
+
+
+                <!-- =================================
+                     VISTA PREVIA
+                ================================== -->
+
+                <div
+                    class="preview-container"
+                    id="previewContainer"
+                >
+
+                    <div class="preview-header">
+
+                        <span>
+                            IMAGEN CARGADA
+                        </span>
+
+                        <span id="fileName">
+                            -
+                        </span>
+
+                    </div>
+
+
+                    <div class="preview-image-wrapper">
+
+                        <img
+                            id="preview"
+                            alt="Vista previa de la imagen"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================
+                     BOTÓN
+                ================================== -->
+
+                <button
+                    id="btnAnalizar"
+                    class="analyze-button"
+                    disabled
+                >
+
+                    <span>
+                        EJECUTAR DIAGNÓSTICO
+                    </span>
+
+                    <span class="button-arrow">
+                        →
+                    </span>
+
+                </button>
+
+
+                <!-- =================================
+                     LOADING
+                ================================== -->
+
+                <div
+                    id="loading"
+                    class="loading"
+                >
+
+                    <div class="scan-animation">
+
+                        <span></span>
+                        <span></span>
+                        <span></span>
+
+                    </div>
+
+                    <strong>
+                        ANALIZANDO IMAGEN
+                    </strong>
+
+                    <p>
+                        La red neuronal está procesando
+                        las características visuales...
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================
+                 RESULTADO
+            ================================== -->
+
+            <section
+                id="resultado"
+                class="results"
+            >
+            </section>
+
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="footer">
+
+        <span>
+            SISTEMA DE APOYO AL DIAGNÓSTICO AGRÍCOLA
+        </span>
+
+        <span>
+            © 2026
+        </span>
+
+    </footer>
+
+
+    <script
+        src="{{ url_for('static', filename='js/script.js') }}"
+    ></script>
+
+</body>
+
+</html>

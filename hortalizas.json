@@ -1,0 +1,838 @@
+{
+    "Amarilleo del Iris en Cebolla": {
+        "tipo": "Enfermedad Viral",
+        "descripcion": "Enfermedad viral de alta destructividad en cultivos de cebolla y ajo. Produce lesiones secas en forma de diamante o alargadas en el follaje, reduciendo drásticamente la fotosíntesis y el desarrollo de bulbos. Es considerada una de las enfermedades virales de mayor importancia económica para el cultivo de cebolla a nivel mundial.",
+        "causa": "Virus de la Mancha Amarilla del Iris (Iris Yellow Spot Virus - IYSV), perteneciente al género Orthotospovirus.",
+        "transmision": "Transmitido de forma persistente por trips vectores, principalmente Thrips tabaci y Frankliniella spp. Los trips adquieren el virus al alimentarse de plantas infectadas y lo transmiten a plantas sanas durante su ciclo de vida. No se transmite por semilla, polen ni contacto mecánico directo.",
+        "sintomas": [
+            "Manchas secas en forma de diamante o alargadas de color marrón claro en hojas",
+            "Lesiones con centros claros y bordes amarillentos o marrones",
+            "Necrosis foliar que progresa desde la base hacia el ápice",
+            "Reducción del crecimiento vegetativo y bulbificación deficiente",
+            "Bulbos de menor tamaño y calidad comercial"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Eliminar plantas voluntarias y restos de cosecha en el campo",
+                "Implementar rotación de cultivos con especies no hospederas (leguminosas, gramíneas forrajeras)",
+                "Controlar poblaciones de trips mediante monitoreo constante",
+                "Usar mallas anti-trips de 50 mesh en etapas tempranas del cultivo",
+                "Sembrar variedades tolerantes cuando estén disponibles",
+                "Evitar cultivos vecinos que atraigan trips (ajos, cebollines)"
+            ],
+            "tratamiento": [
+                "No existe cura para plantas infectadas; el control es principalmente preventivo y cultural",
+                "Aplicar extracto de ajos (macerar 100 g de ajo en 1 litro de agua, diluir 1:10) como repelente de trips",
+                "Aplicar extracto de ruda (Ruta graveolens) repelente natural de trips",
+                "Aplicar purín de ortiga (Urtica dioica) como fortificante foliar y repelente",
+                "Aplicar aceite de neem puro (3-5 mL/L de agua) como repelente, anti-alimentario y regulador de crecimiento de trips",
+                "Retirar y destruir (enterrar profundamente o compostar a alta temperatura) plantas sintomáticas para reducir el inóculo viral",
+                "Manejar malezas hospederas alrededor del cultivo mediante deshierbe manual",
+                "Fomentar la presencia de enemigos naturales de trips como crisopas, ácaros depredadores y avispas parasitoides",
+                "Aplicar jabón potásico diluido (10-20 g/L) como complemento repelente en infestaciones tempranas de trips"
+            ],
+            "costo": "Bajo a Moderado"
+        }
+    },
+    "Hoja Saludable de Cebolla": {
+        "tipo": "Condición Normal",
+        "descripcion": "Estado fisiológico óptimo del follaje de cebolla, caracterizado por un crecimiento vigoroso, coloración verde intenso y ausencia de lesiones, manchas o síntomas patológicos. Representa la condición de referencia para evaluar la sanidad del cultivo.",
+        "causa": "Desarrollo normal de la planta bajo condiciones adecuadas de nutrición, riego, manejo agronómico y ausencia de patógenos o plagas.",
+        "transmision": "No aplica. La condición saludable se mantiene mediante buenas prácticas agrícolas.",
+        "sintomas": [
+            "Hojas de color verde intenso y uniforme",
+            "Lámina folial turgente y erecta",
+            "Bordes foliares sin necrosis ni enrollamiento",
+            "Crecimiento vigoroso y uniforme en el lote",
+            "Bulbos con desarrollo normal y buen calibre"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Mantener una nutrición balanceada con compost maduro, humus de lombriz y biofertilizantes",
+                "Riego adecuado evitando déficit o exceso de humedad",
+                "Control preventivo de malezas mediante acolchado orgánico y deshierbe manual",
+                "Monitoreo periódico del estado fitosanitario del cultivo",
+                "Usar semilla certificada de alta calidad",
+                "Aplicar biopreparados preventivos como purín de ortiga o caldo sulfocálcico"
+            ],
+            "tratamiento": [
+                "No requiere tratamiento; mantener las prácticas culturales óptimas",
+                "Documentar condiciones favorables para replicar en futuros ciclos",
+                "Continuar con el programa de manejo integrado de plagas orgánico (MIPO)"
+            ],
+            "costo": "Nulo"
+        }
+    },
+    "Mancha Púrpura de la Cebolla": {
+        "tipo": "Enfermedad Fúngica",
+        "descripcion": "Enfermedad foliar y de bulbo causada por el hongo Alternaria porri. Afecta hojas, tallos florales, semillas y bulbos, produciendo manchas características de color púrpura a marrón. En condiciones favorables puede causar pérdidas de rendimiento de hasta el 30% y afectar la calidad de almacenamiento de bulbos.",
+        "causa": "Hongo Alternaria porri (Ellis) Cif. El patógeno sobrevive en residuos de cultivo infectados y en el suelo como micelio y esporas.",
+        "transmision": "Las esporas son dispersadas por el viento, salpicaduras de agua de lluvia o riego, y contacto con herramientas contaminadas. La germinación de esporas requiere humedad libre en el follaje y temperaturas entre 20°C y 30°C con humedad relativa superior al 80%.",
+        "sintomas": [
+            "Manchas pequeñas, hundidas e irregulares de color blanquecino en hojas viejas",
+            "Lesiones elípticas de color marrón o púrpura con zonas concéntricas claras y oscuras",
+            "Borde amarillento alrededor de las lesiones avanzadas",
+            "Necrosis y marchitamiento de hojas desde el ápice",
+            "Pudrición esponjosa amarilla a rojiza en bulbos durante almacenamiento"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Usar semilla certificada libre de patógenos",
+                "Rotar cultivos cada 3 a 4 años con especies no hospederas (leguminosas, crucíferas)",
+                "Aumentar el espaciamiento entre plantas para mejorar ventilación",
+                "Evitar daños mecánicos durante labores culturales",
+                "Controlar trips de la cebolla orgánicamente, ya que debilitan la planta",
+                "Asegurar buen drenaje del suelo y evitar riego por aspersión excesivo",
+                "Aplicar compost maduro para aumentar la microbiota benéfica del suelo"
+            ],
+            "tratamiento": [
+                "Aplicar caldo sulfocálcico (azufre + cal) cada 10-15 días como fungicida orgánico de contacto",
+                "Aplicar bicarbonato de sodio (5 g/L de agua) con jabón potásico (2 g/L) como fungicida foliar",
+                "Aplicar extracto acuoso de neem (Azadirachta indica) diluido 1:10 como antifúngico y repelente",
+                "Aplicar purín de cola de caballo (Equisetum arvense) rico en sílice, fortificante y fungicida preventivo",
+                "Aplicar purín de ortiga (Urtica dioica) como bioestimulante que refuerza las defensas naturales",
+                "Aplicar extracto de ajo (Allium sativum) macerado en agua como fungicida natural",
+                "Aplicar leche diluida (1 parte de leche por 9 de agua) como fungicida foliar orgánico",
+                "Retirar y destruir hojas severamente afectadas (compostaje térmico o entierro profundo)",
+                "Inocular suelo con Trichoderma harzianum o Trichoderma viride como antagonista fúngico",
+                "Aplicar ceniza de madera finamente tamizada al follaje (crea ambiente alcalino desfavorable al hongo)"
+            ],
+            "costo": "Bajo a Moderado"
+        }
+    },
+    "Tizón Foliar Mixto de la Cebolla": {
+        "tipo": "Enfermedad Fúngica",
+        "descripcion": "Complejo de enfermedades foliares causado principalmente por Stemphylium vesicarium (anteriormente Pleospora allii) y Botrytis squamosa. Ambos patógenos pueden actuar de manera simultánea o secuencial, causando necrosis extensa del follaje, reducción de la capacidad fotosintética y disminución del rendimiento de bulbos. Es especialmente destructivo en condiciones de alta humedad y temperaturas moderadas.",
+        "causa": "Complejo fúngico: Stemphylium vesicarium (tizón por Stemphylium) y/o Botrytis squamosa (tizón por Botrytis). Ambos patógenos sobreviven en residuos de cultivo y suelo.",
+        "transmision": "Las esporas son dispersadas por el viento, salpicaduras de agua y herramientas agrícolas. Stemphylium invade preferentemente tejido dañado o senescente, mientras que Botrytis requiere periodos prolongados de humedad en el follaje (más de 7-14 horas) con temperaturas entre 9°C y 25°C.",
+        "sintomas": [
+            "Manchas acuosas de color blanco a amarillo claro en hojas",
+            "Lesiones alargadas de color marrón con centros tostados y zonas concéntricas",
+            "Necrosis extensa que causa marchitamiento y muerte de hojas",
+            "Presencia de micelio grisáceo en condiciones de alta humedad (Botrytis)",
+            "Lesiones orientadas hacia el lado del viento predominante",
+            "Reducción del crecimiento y bulbificación deficiente"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Seleccionar variedades resistentes cuando estén disponibles",
+                "Sembrar en dirección del viento predominante para favorecer secado del follaje",
+                "Reducir densidad de siembra para mejorar circulación de aire",
+                "Evitar exceso de nitrógeno que promueve crecimiento suceptible; preferir compost y humus",
+                "Eliminar residuos de cultivo y enterrarlos profundamente o compostar a alta temperatura después de la cosecha",
+                "Rotar cultivos durante 4 años con especies no hospederas (leguminosas, gramíneas)",
+                "Asegurar drenaje adecuado del terreno",
+                "Usar acolchado orgánico para evitar salpicaduras de suelo al follaje"
+            ],
+            "tratamiento": [
+                "Aplicar caldo sulfocálcico cada 7-10 días como fungicida orgánico de contacto",
+                "Aplicar bicarbonato de sodio (5 g/L) con jabón potásico (2 g/L) como fungicida foliar orgánico",
+                "Aplicar purín de cola de caballo (Equisetum arvense) cada 10 días; rico en sílice antifúngico",
+                "Aplicar extracto de ajo (Allium sativum) macerado 48 horas, diluido 1:10",
+                "Aplicar extracto de canela (Cinnamomum verum) como antifúngico natural potente",
+                "Aplicar leche diluida (1:9 en agua) como fungicida foliar orgánico contra Botrytis",
+                "Aplicar purín de ortiga como bioestimulante que refuerza las defensas de la planta",
+                "Aplicar aceite de neem (3-5 mL/L) como antifúngico y regulador de crecimiento",
+                "Inocular suelo y aplicar foliar con Trichoderma harzianum como antagonista de Botrytis",
+                "Aplicar Bacillus subtilis como biocontrolador foliar y de suelo",
+                "Retirar hojas afectadas severamente y destruirlas (no dejar en el campo)",
+                "Mejorar ventilación del lote podando hojas inferiores si es necesario"
+            ],
+            "costo": "Bajo a Moderado"
+        }
+    },
+    "Mancha Gris del Maíz": {
+        "tipo": "Enfermedad Fúngica",
+        "descripcion": "Enfermedad foliar de alta importancia económica en el cultivo de maíz, causada por el hongo Cercospora zeae-maydis. Produce lesiones características de color grisáceo a bronceado que corren paralelas a las venas de la hoja. En condiciones favorables, las lesiones coalescen y pueden cubrir toda la lámina foliar, reduciendo drásticamente la fotosíntesis y causando pérdidas de rendimiento significativas si la infección ocurre antes del llenado del grano.",
+        "causa": "Hongo Cercospora zeae-maydis. El patógeno sobrevive en residuos vegetales del suelo durante largos períodos de tiempo.",
+        "transmision": "Las esporas son dispersadas desde el suelo hacia las hojas inferiores por salpicaduras de lluvia y corrientes de aire. El ciclo de vida del hongo se completa en 14-21 días en variedades susceptibles. Se favorece por temperaturas elevadas (25-30°C), alta humedad relativa, rocío, niebla y humedad foliar durante períodos prolongados.",
+        "sintomas": [
+            "Pequeñas manchas necróticas de color café o bronceado en hojas inferiores",
+            "Lesiones con halo amarillo clorótico alrededor",
+            "Lesiones rectangulares y alargadas que corren paralelas a las venas de la hoja",
+            "Coloración grisácea en lesiones avanzadas",
+            "Coalescencia de lesiones que pueden abarcar toda la hoja",
+            "Pérdida de área foliar verde y reducción de la fotosíntesis"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Seleccionar variedades de maíz con mayor tolerancia a Cercospora",
+                "Implementar rotación de cultivos con leguminosas o crucíferas",
+                "Incorporar residuos de cosecha al suelo con compostaje acelerado para reducir inóculo",
+                "Evitar densidades de siembra excesivas que reduzcan ventilación",
+                "Mantener un balance adecuado de nutrientes con abonos orgánicos, evitando exceso de nitrógeno",
+                "Monitorear frecuentemente las hojas inferiores del cultivo",
+                "Usar coberturas vivas o muertes para reducir salpicaduras de suelo"
+            ],
+            "tratamiento": [
+                "Aplicar caldo sulfocálcico cada 10-15 días como fungicida orgánico de contacto",
+                "Aplicar bicarbonato de sodio (5 g/L de agua) con jabón potásico (2 g/L) como fungicida foliar",
+                "Aplicar purín de cola de caballo (Equisetum arvense) rico en sílice, fortificante foliar y fungicida preventivo",
+                "Aplicar extracto de ajo (Allium sativum) macerado 48 horas, diluido 1:10 como antifúngico",
+                "Aplicar extracto de canela (Cinnamomum verum) como potente antifúngico natural",
+                "Aplicar leche diluida (1 parte de leche por 9 de agua) como fungicida foliar orgánico",
+                "Aplicar purín de ortiga (Urtica dioica) como bioestimulante que activa las defensas de la planta",
+                "Aplicar compost tea (té de compost aerobio) como inoculante de microorganismos benéficos",
+                "Inocular suelo y aplicar foliar con Trichoderma harzianum como antagonista fúngico",
+                "Aplicar Bacillus subtilis como biocontrolador foliar",
+                "Aplicar ceniza de madera finamente tamizada al follaje (altera pH superficial desfavorable al hongo)",
+                "Evaluar el clima: en condiciones cálidas y secas, reducir frecuencia de aplicaciones"
+            ],
+            "costo": "Bajo a Moderado"
+        }
+    },
+    "Hoja Saludable de Maíz": {
+        "tipo": "Condición Normal",
+        "descripcion": "Estado fisiológico óptimo del follaje de maíz, caracterizado por un crecimiento vigoroso, coloración verde intenso y uniforme, y ausencia de lesiones, manchas o síntomas patológicos. Representa la condición de referencia para evaluar la sanidad del cultivo y es fundamental para el entrenamiento de modelos de detección automática de enfermedades.",
+        "causa": "Desarrollo normal de la planta bajo condiciones adecuadas de nutrición, riego, manejo agronómico y ausencia de patógenos o plagas.",
+        "transmision": "No aplica. La condición saludable se mantiene mediante buenas prácticas agrícolas.",
+        "sintomas": [
+            "Hojas de color verde intenso y uniforme",
+            "Lámina folial turgente y erecta",
+            "Bordes foliares sin necrosis ni enrollamiento",
+            "Crecimiento vigoroso y uniforme en el lote",
+            "Mazorcas con desarrollo normal y buen llenado de granos"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Mantener una nutrición balanceada con compost maduro, humus de lombriz y biofertilizantes",
+                "Riego adecuado evitando déficit o exceso de humedad",
+                "Control preventivo de malezas mediante acolchado orgánico y deshierbe manual",
+                "Monitoreo periódico del estado fitosanitario del cultivo",
+                "Usar semilla certificada de alta calidad y variedades adaptadas a la zona",
+                "Aplicar biopreparados preventivos como purín de ortiga o compost tea"
+            ],
+            "tratamiento": [
+                "No requiere tratamiento; mantener las prácticas culturales óptimas",
+                "Documentar condiciones favorables para replicar en futuros ciclos",
+                "Continuar con el programa de manejo integrado de plagas orgánico (MIPO)"
+            ],
+            "costo": "Nulo"
+        }
+    },
+    "Roya Común del Maíz": {
+        "tipo": "Enfermedad Fúngica",
+        "descripcion": "Enfermedad foliar causada por el hongo basidiomicete Puccinia sorghi. Es considerada endémica en múltiples regiones productoras de maíz y ha aumentado su importancia en los últimos años. Produce pústulas características de color herrumbroso oscuro en hojas, reduciendo el área foliar verde y la capacidad fotosintética. La planta compensa removilizando carbohidratos desde el tallo, lo que debilita la caña y aumenta el riesgo de vuelco.",
+        "causa": "Hongo Puccinia sorghi Schwein. Es un parásito absoluto que necesita un hospedero vivo para sobrevivir. Utiliza como hospedante alterno al género Oxalis spp. para completar su ciclo durante el invierno.",
+        "transmision": "Las uredosporas son dispersadas por el viento y la lluvia desde hospederos alternos (Oxalis spp.) hacia las hojas de maíz. Las temperaturas ideales para la germinación de esporas se consideran entre 16°C y 25°C, con condiciones de mojado foliar de al menos 6 horas. Se asocia a fechas de siembras tempranas, amplitud térmica y temperaturas nocturnas frescas.",
+        "sintomas": [
+            "Puntos cloróticos iniciales en la superficie de la hoja",
+            "Pústulas urediniosóricas grandes, alargadas y de color herrumbroso oscuro",
+            "Pústulas presentes en el haz y envés de las hojas",
+            "Pústulas que se vuelven negras al final del ciclo (teliosporas)",
+            "Disminución del área foliar verde y limitación de la intercepción de radiación solar",
+            "Debilitamiento de la caña y aumento del riesgo de vuelco"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Seleccionar variedades de maíz con mayor tolerancia a roya",
+                "Ajustar fechas de siembra para evitar que etapas críticas coincidan con condiciones favorables",
+                "Eliminar malezas del género Oxalis spp. en y alrededor del lote mediante deshierbe manual",
+                "Monitorear frecuentemente el cultivo, especialmente en etapas tempranas",
+                "Mantener un programa de nutrición orgánica balanceada para fortalecer la planta",
+                "Evitar exceso de nitrógeno soluble que genera tejido suculento y susceptible"
+            ],
+            "tratamiento": [
+                "Aplicar caldo sulfocálcico cada 10-15 días como fungicida orgánico de contacto",
+                "Aplicar bicarbonato de sodio (5 g/L) con jabón potásico (2 g/L) como fungicida foliar",
+                "Aplicar purín de cola de caballo (Equisetum arvense) rico en sílice, fortificante y fungicida preventivo",
+                "Aplicar extracto de ajo (Allium sativum) macerado 48 horas, diluido 1:10",
+                "Aplicar extracto de canela (Cinnamomum verum) como potente antifúngico natural",
+                "Aplicar sulfato de cobre orgánico (bordelés reducido, máximo 1 kg/ha/ciclo) solo en casos severos y como último recurso",
+                "Aplicar leche diluida (1:9 en agua) como fungicida foliar orgánico",
+                "Aplicar purín de ortiga (Urtica dioica) como bioestimulante que activa las defensas de la planta",
+                "Aplicar compost tea (té de compost aerobio) como inoculante de microorganismos benéficos",
+                "Inocular suelo y aplicar foliar con Trichoderma harzianum como antagonista fúngico",
+                "Aplicar Bacillus subtilis como biocontrolador foliar",
+                "Retirar hojas severamente afectadas cuando la infestación sea localizada"
+            ],
+            "costo": "Bajo a Moderado"
+        }
+    },
+    "Tizón Foliar del Maíz": {
+        "tipo": "Enfermedad Fúngica",
+        "descripcion": "Enfermedad foliar altamente destructiva causada por el hongo Exserohilum turcicum (sinónimo Helminthosporium turcicum). Produce lesiones características en forma de cigarro o canoa de color gris verdoso a tostado, con bordes oscuros. En condiciones severas puede causar pérdidas de rendimiento de hasta el 70% si la infección se propaga a las partes superiores de la planta durante el desarrollo de la mazorca.",
+        "causa": "Hongo Exserohilum turcicum (anteriormente Helminthosporium turcicum). Sobrevive en residuos de hojas de maíz en el suelo. Se conocen varias razas del patógeno que interactúan diferentemente con genes de resistencia específicos.",
+        "transmision": "Las esporas se dispersan por salpicaduras de lluvia, corrientes de aire y viento. Requieren presencia de agua libre en la superficie de la hoja durante 8 a 12 horas, temperaturas de 18°C a 27°C y baja luminosidad (días nublados). Las lesiones nuevas pueden producir esporas en tan solo una semana, permitiendo un rápido progreso de la enfermedad. El sorgo es otro huésped favorito del hongo.",
+        "sintomas": [
+            "Lesiones pequeñas, ovales y de color gris verdoso en hojas inferiores",
+            "Lesiones elípticas que adoptan forma de cigarro o canoa de 2.5 a 15 cm de largo",
+            "Color tostado con bordes oscuros y márgenes verde claro acuoso",
+            "Áreas oscuras de esporulación fúngica en condiciones de alta humedad",
+            "Coalescencia de lesiones que pueden necrosar toda la lámina folial",
+            "Muerte y aplanamiento del follaje en casos severos"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Seleccionar variedades con mayor tolerancia",
+                "Implementar rotación de cultivos de al menos 2 años con leguminosas, girasol o crucíferas",
+                "Incorporar completamente los residuos de maíz al suelo mediante compostaje para acelerar descomposición",
+                "Ajustar fechas de siembra para evitar coincidencia con condiciones ambientales favorables",
+                "Evitar densidades de siembra excesivamente altas que creen microclima húmedo",
+                "Mantener balance adecuado de nutrientes con compost y biofertilizantes",
+                "Evitar riego por aspersión excesivo; preferir riego por goteo o surcos",
+                "Eliminar sorgo y otras malezas hospederas en los alrededores"
+            ],
+            "tratamiento": [
+                "Aplicar caldo sulfocálcico cada 7-10 días como fungicida orgánico de contacto",
+                "Aplicar bicarbonato de sodio (5 g/L) con jabón potásico (2 g/L) como fungicida foliar",
+                "Aplicar purín de cola de caballo (Equisetum arvense) cada 10 días; rico en sílice antifúngico",
+                "Aplicar extracto de ajo (Allium sativum) macerado 48 horas, diluido 1:10",
+                "Aplicar extracto de canela (Cinnamomum verum) como potente antifúngico natural",
+                "Aplicar leche diluida (1:9 en agua) como fungicida foliar orgánico",
+                "Aplicar purín de ortiga (Urtica dioica) como bioestimulante que refuerza las defensas naturales",
+                "Aplicar compost tea (té de compost aerobio) como inoculante de microorganismos benéficos",
+                "Inocular suelo y aplicar foliar con Trichoderma harzianum como antagonista fúngico",
+                "Aplicar Bacillus subtilis como biocontrolador foliar y de suelo",
+                "Aplicar ceniza de madera finamente tamizada al follaje (altera pH superficial desfavorable al hongo)",
+                "Retirar hojas afectadas severamente y destruirlas (compostaje térmico o entierro profundo)",
+                "Mejorar ventilación del lote mediante poda selectiva de hojas inferiores si es necesario"
+            ],
+            "costo": "Bajo a Moderado"
+        }
+    },
+    "Antracnosis del Pepino": {
+        "tipo": "Enfermedad Fúngica",
+        "descripcion": "Enfermedad foliar y de fruto causada por el hongo Colletotrichum orbiculare (anteriormente C. lagenarium). Produce lesiones circulares características en hojas, tallos y frutos, con centros oscuros y halos cloróticos amarillentos. En frutos, las lesiones son hundidas y de color salmón a naranja en etapas avanzadas por la presencia de conidios. Puede causar pérdidas de rendimiento de hasta el 50% en condiciones favorables y es particularmente destructiva en climas tropicales y subtropicales con alta humedad.",
+        "causa": "Hongo Colletotrichum orbiculare. El patógeno sobrevive en semillas infectadas, residuos de cultivo y en el suelo durante varios años.",
+        "transmision": "Las esporas son dispersadas por salpicaduras de agua de lluvia o riego, herramientas contaminadas y contacto mecánico. Se favorece por temperaturas de 22-27°C con alta humedad relativa y presencia de agua libre en el follaje. Las heridas causadas por insectos o labores culturales facilitan la entrada del patógeno.",
+        "sintomas": [
+            "Manchas circulares en hojas con centros oscuros y halos amarillentos",
+            "Lesiones en tallos de color marrón oscuro que pueden causar chancros",
+            "Manchas hundidas en frutos de color salmón, naranja o marrón",
+            "Presencia de masas esporales de color salmón/rosado en lesiones húmedas",
+            "Defoliación progresiva en casos severos",
+            "Pudrición secundaria de frutos en contacto con el suelo"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Usar semilla certificada libre de patógenos o desinfectar con agua caliente (50°C por 20 minutos)",
+                "Implementar rotación de cultivos de 3 a 4 años con especies no hospederas (leguminosas, gramíneas)",
+                "Evitar riego por aspersión; preferir riego por goteo o surcos",
+                "Aumentar espaciamiento entre plantas para mejorar ventilación",
+                "Eliminar y destruir residuos de cultivo infectados (compostaje térmico o entierro profundo)",
+                "Controlar insectos vectores y herbívoros que causan heridas en el follaje",
+                "Usar acolchado orgánico para evitar salpicaduras de suelo"
+            ],
+            "tratamiento": [
+                "Aplicar caldo sulfocálcico cada 10-15 días como fungicida orgánico de contacto",
+                "Aplicar bicarbonato de sodio (5 g/L) con jabón potásico (2 g/L) como fungicida foliar",
+                "Aplicar extracto acuoso de neem (Azadirachta indica) diluido 1:10 como antifúngico y repelente",
+                "Aplicar purín de cola de caballo (Equisetum arvense) rico en sílice, fortificante y fungicida preventivo",
+                "Aplicar extracto de ajo (Allium sativum) macerado 48 horas, diluido 1:10 como antifúngico natural",
+                "Aplicar extracto de canela (Cinnamomum verum) como potente antifúngico natural",
+                "Aplicar compost tea (té de compost aerobio) como inoculante de microorganismos benéficos",
+                "Inocular suelo y aplicar foliar con Trichoderma harzianum como antagonista fúngico",
+                "Aplicar Bacillus subtilis como biocontrolador foliar y de suelo",
+                "Retirar frutos y hojas severamente afectados y destruirlos (no compostar a temperatura ambiente)",
+                "Aplicar leche diluida (1:9 en agua) como fungicida foliar orgánico"
+            ],
+            "costo": "Bajo a Moderado"
+        }
+    },
+    "Fruto Sano de Pepino": {
+        "tipo": "Condición Normal",
+        "descripcion": "Estado fisiológico óptimo del fruto de pepino, caracterizado por un desarrollo uniforme, coloración verde intenso y uniforme, piel lisa sin lesiones, manchas o deformaciones, y firmeza adecuada para cosecha. Representa la condición de referencia para evaluar la calidad del cultivo.",
+        "causa": "Desarrollo normal del fruto bajo condiciones adecuadas de nutrición, riego, manejo agronómico y ausencia de patógenos o plagas.",
+        "transmision": "No aplica. La condición de fruto sano se mantiene mediante buenas prácticas agrícolas.",
+        "sintomas": [
+            "Fruto de color verde intenso y uniforme",
+            "Piel lisa, turgente y sin lesiones ni manchas",
+            "Forma cilíndrica o alargada característica de la variedad",
+            "Tamaño y calibre acorde a la etapa de desarrollo",
+            "Ausencia de pudriciones, deformaciones o cicatrices",
+            "Pedúnculo sano sin signos de necrosis"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Mantener una nutrición balanceada con compost maduro, humus de lombriz y biofertilizantes",
+                "Riego adecuado evitando déficit o exceso de humedad",
+                "Control preventivo de malezas, plagas y enfermedades",
+                "Monitoreo periódico del estado fitosanitario del cultivo",
+                "Usar semilla certificada de alta calidad",
+                "Evitar daños mecánicos durante labores culturales y cosecha",
+                "Mantener el fruto elevado del suelo mediante entutorado o acolchado"
+            ],
+            "tratamiento": [
+                "No requiere tratamiento; mantener las prácticas culturales óptimas",
+                "Documentar condiciones favorables para replicar en futuros ciclos",
+                "Continuar con el programa de manejo integrado de plagas orgánico (MIPO)"
+            ],
+            "costo": "Nulo"
+        }
+    },
+    "Hoja Saludable de Pepino": {
+        "tipo": "Condición Normal",
+        "descripcion": "Estado fisiológico óptimo del follaje de pepino, caracterizado por un crecimiento vigoroso, coloración verde intenso y uniforme, lámina folial turgente y ausencia de lesiones, manchas o síntomas patológicos. Representa la condición de referencia para evaluar la sanidad del cultivo.",
+        "causa": "Desarrollo normal de la planta bajo condiciones adecuadas de nutrición, riego, manejo agronómico y ausencia de patógenos o plagas.",
+        "transmision": "No aplica. La condición saludable se mantiene mediante buenas prácticas agrícolas.",
+        "sintomas": [
+            "Hojas de color verde intenso y uniforme",
+            "Lámina folial turgente, extendida y sin enrollamiento",
+            "Bordes foliares sin necrosis ni clorosis",
+            "Nervaduras de color verde claro bien definidas",
+            "Crecimiento vigoroso y uniforme en el lote",
+            "Ausencia de manchas, agujeros o presencia de plagas"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Mantener una nutrición balanceada con compost maduro, humus de lombriz y biofertilizantes",
+                "Riego adecuado evitando déficit o exceso de humedad",
+                "Control preventivo de malezas mediante acolchado orgánico y deshierbe manual",
+                "Monitoreo periódico del estado fitosanitario del cultivo",
+                "Usar semilla certificada de alta calidad",
+                "Aplicar biopreparados preventivos como purín de ortiga o compost tea"
+            ],
+            "tratamiento": [
+                "No requiere tratamiento; mantener las prácticas culturales óptimas",
+                "Documentar condiciones favorables para replicar en futuros ciclos",
+                "Continuar con el programa de manejo integrado de plagas orgánico (MIPO)"
+            ],
+            "costo": "Nulo"
+        }
+    },
+    "Marchitez Bacteriana del Pepino": {
+        "tipo": "Enfermedad Bacteriana",
+        "descripcion": "Enfermedad vascular altamente destructiva causada por la bacteria Erwinia tracheiphila. Afecta el sistema vascular de las cucurbitáceas, bloqueando el transporte de agua y nutrientes y provocando el colapso rápido de la planta. Es transmitida principalmente por escarabajos del pepino (Diabrotica undecimpunctata y Acalymma vittatum). Una vez que los síntomas son visibles, la planta no puede curarse y debe eliminarse.",
+        "causa": "Bacteria Erwinia tracheiphila. Es un patógeno vascular obligado que sobrevive en el intestino de los escarabajos del pepino.",
+        "transmision": "Transmitida exclusivamente por escarabajos del pepino (cucumber beetles) que adquieren la bacteria al alimentarse de plantas infectadas y la transmiten a plantas sanas durante la alimentación. Los escarabajos rayados (Diabrotica) y manchados (Acalymma) son los principales vectores. La bacteria penetra a través de heridas en el follaje y se multiplica en los vasos xilemáticos, formando masas bacterianas que obstruyen el flujo de agua.",
+        "sintomas": [
+            "Marchitamiento repentino de hojas superiores durante el día con posible recuperación nocturna",
+            "Hojas que pierden brillo y desarrollan bordes marrones",
+            "Hilos viscosos de color blanquecino al separar el tallo (masas bacterianas)",
+            "Decoloración vascular marrón o naranja al cortar el tallo longitudinalmente",
+            "Marchitamiento permanente y muerte de la planta en etapas avanzadas",
+            "Presencia de escarabajos del pepino en el cultivo"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Usar coberturas flotantes (row covers) en etapas tempranas para excluir escarabajos vectores",
+                "Plantar cultivos trampa como calabaza Blue Hubbard para atraer escarabajos lejos del pepino",
+                "Eliminar plantas voluntarias de cucurbitáceas que puedan servir de reservorio",
+                "Controlar escarabajos del pepino mediante métodos orgánicos desde etapas tempranas",
+                "Rotar cultivos con especies no hospederas (maíz, frijoles, gramíneas)",
+                "Mejorar salud del suelo con compost orgánico para fortalecer las plantas",
+                "Monitorear semanalmente la presencia de escarabajos del pepino"
+            ],
+            "tratamiento": [
+                "No existe cura para plantas infectadas; deben retirarse y destruirse inmediatamente",
+                "Desenterrar plantas sintomáticas completas (raíces incluidas) y quemarlas o compostar a alta temperatura (>60°C)",
+                "Desinfectar herramientas de cultivo con alcohol o hipoclorito de sodio diluido entre plantas",
+                "Aplicar aceite de neem (3-5 mL/L) como repelente de escarabajos del pepino",
+                "Aplicar arcilla de caolín al follaje como barrera física que previene la alimentación de escarabajos",
+                "Aplicar extracto de ajos (Allium sativum) macerado 48 horas, diluido 1:10 como repelente",
+                "Aplicar Bacillus subtilis o Bacillus velezensis al suelo como probiótico que fortalece defensas radiculares",
+                "Fomentar presencia de enemigos naturales de escarabajos como avispas parasitoides y pájaros insectívoros",
+                "Aplicar trampas amarillas con feromonas para monitoreo y captura de escarabajos",
+                "Barreras físicas de malla fina (agrotextil) para proteger plántulas de escarabajos"
+            ],
+            "costo": "Bajo a Moderado"
+        }
+    },
+    "Mildiu Velloso del Pepino": {
+        "tipo": "Enfermedad Fúngica (Oomiceto)",
+        "descripcion": "Enfermedad foliar altamente destructiva causada por el oomiceto Pseudoperonospora cubensis. Es considerada la enfermedad más importante del pepino a nivel mundial. Produce manchas angulares amarillentas en el haz de las hojas y un crecimiento velloso de color grisáceo a violáceo en el envés. En condiciones favorables puede defoliar completamente la planta en pocos días, causando pérdidas de rendimiento cercanas al 100%.",
+        "causa": "Oomiceto Pseudoperonospora cubensis. Es un parásito obligado que necesita tejido vivo de cucurbitáceas para sobrevivir. Sobrevive entre ciclos en residuos vegetales y plantas voluntarias.",
+        "transmision": "Las zoosporas son dispersadas por salpicaduras de agua de lluvia o riego, viento y herramientas contaminadas. Se favorece por temperaturas moderadas (15-25°C), alta humedad relativa (>85%) y noches frías con rocío abundante. La germinación requiere presencia de agua libre en el follaje. El ciclo de infección puede completarse en tan solo 4 días en condiciones óptimas.",
+        "sintomas": [
+            "Manchas angulares amarillentas o cloróticas en el haz de las hojas, limitadas por nervaduras",
+            "Crecimiento velloso de color grisáceo a violáceo en el envés de las hojas",
+            "Manchas que se unen y forman áreas necrosadas marrones",
+            "Hojas que se tornan necróticas, quebradizas y caen prematuramente",
+            "Defoliación severa que expone frutos al sol causando quemaduras solares",
+            "Reducción drástica de la fotosíntesis y rendimiento"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Seleccionar variedades de pepino con resistencia parcial o intermedia al mildiu velloso",
+                "Implementar rotación de cultivos de 2 a 3 años con especies no hospederas",
+                "Evitar riego por aspersión; preferir riego por goteo en horas de la mañana",
+                "Aumentar espaciamiento y usar entutorado vertical para mejorar ventilación",
+                "Eliminar plantas voluntarias de cucurbitáceas y residuos de cultivo",
+                "Monitorear frecuentemente, especialmente en etapas tempranas y después de lluvias",
+                "Usar invernaderos con ventilación forzada para reducir humedad"
+            ],
+            "tratamiento": [
+                "Aplicar caldo sulfocálcico cada 7-10 días como fungicida orgánico de contacto",
+                "Aplicar bicarbonato de sodio (5 g/L) con jabón potásico (2 g/L) como fungicida foliar",
+                "Aplicar aceite de neem (3-5 mL/L) como asfixiante del patógeno y repelente",
+                "Aplicar purín de cola de caballo (Equisetum arvense) rico en sílice, fortificante y fungicida preventivo",
+                "Aplicar extracto de ajo (Allium sativum) macerado 48 horas, diluido 1:10",
+                "Aplicar extracto de canela (Cinnamomum verum) como potente antifúngico natural",
+                "Aplicar leche diluida (1:9 en agua) como fungicida foliar orgánico",
+                "Aplicar purín de ortiga (Urtica dioica) como bioestimulante que activa las defensas de la planta",
+                "Aplicar peróxido de hidrógeno diluido (10 mL/L) como desinfectante foliar de contacto",
+                "Aplicar compost tea (té de compost aerobio) como inoculante de microorganismos benéficos",
+                "Inocular suelo y aplicar foliar con Trichoderma harzianum como antagonista",
+                "Aplicar Bacillus subtilis como biocontrolador foliar",
+                "Retirar hojas severamente afectadas para reducir fuente de inóculo"
+            ],
+            "costo": "Bajo a Moderado"
+        }
+    },
+    "Pudrición Ventral del Pepino": {
+        "tipo": "Enfermedad Fúngica",
+        "descripcion": "Enfermedad que afecta la cara ventral o zona de contacto del fruto con el suelo, causada principalmente por hongos del suelo como Botrytis cinerea (pudrición gris), Rhizoctonia solani o Pythium spp. La humedad excesiva en la zona de contacto y la falta de ventilación crean condiciones propicias para el desarrollo de estos patógenos. Produce manchas húmedas que progresan a pudriciones blandas, reduciendo drásticamente la calidad comercial del fruto.",
+        "causa": "Complejo fúngico del suelo: Botrytis cinerea (pudrición gris), Rhizoctonia solani y/o Pythium spp. Los patógenos sobreviven en el suelo y en residuos vegetales en descomposición.",
+        "transmision": "Los patógenos del suelo germinan y infectan el fruto directamente por contacto con suelo contaminado o a través de salpicaduras de agua. Se favorece por suelos mal drenados, exceso de humedad, densidades de siembra altas y frutos en contacto directo con el suelo. Las heridas y el estrés hídrico aumentan la susceptibilidad.",
+        "sintomas": [
+            "Manchas húmedas y acuosas en la cara ventral del fruto (zona de contacto con el suelo)",
+            "Pudrición blanda de color blanquecino a grisáceo (Botrytis)",
+            "Presencia de micelio algodonoso gris en condiciones de alta humedad",
+            "Lesiones que se expanden rápidamente cubriendo gran parte del fruto",
+            "Olor desagradable a podredumbre en etapas avanzadas",
+            "Frutos afectados no son comercializables"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Usar acolchado orgánico (paja, rafia, plástico biodegradable) para elevar frutos del suelo",
+                "Implementar entutorado vertical para mantener frutos alejados del suelo",
+                "Asegurar buen drenaje del suelo y evitar encharcamientos",
+                "Evitar riego excesivo; preferir riego por goteo en horas de la mañana",
+                "Eliminar residuos vegetales y frutos caídos del suelo del invernadero o campo",
+                "Rotar cultivos con especies no hospederas durante 2 a 3 años",
+                "Controlar malezas que puedan servir de reservorio de patógenos",
+                "Mantener ventilación adecuada para reducir humedad en el microclima del fruto"
+            ],
+            "tratamiento": [
+                "Retirar y destruir frutos afectados inmediatamente (no dejar en el campo)",
+                "Aplicar caldo sulfocálcico en el suelo alrededor de las plantas como desinfectante",
+                "Aplicar bicarbonato de sodio (5 g/L) con jabón potásico (2 g/L) al follaje y suelo",
+                "Aplicar extracto acuoso de neem (Azadirachta indica) diluido 1:10 como antifúngico",
+                "Aplicar purín de cola de caballo (Equisetum arvense) rico en sílice, fortificante y fungicida",
+                "Aplicar extracto de ajo (Allium sativum) macerado 48 horas, diluido 1:10",
+                "Aplicar leche diluida (1:9 en agua) como fungicida orgánico",
+                "Inocular suelo con Trichoderma harzianum como antagonista de Botrytis y Rhizoctonia",
+                "Aplicar Bacillus subtilis al suelo como biocontrolador de patógenos del suelo",
+                "Aplicar compost tea (té de compost aerobio) al suelo para aumentar microbiota benéfica",
+                "Aplicar ceniza de madera finamente tamizada al suelo (crea ambiente alcalino desfavorable)",
+                "Mejorar drenaje del suelo con compost y materia orgánica"
+            ],
+            "costo": "Bajo a Moderado"
+        }
+    },
+    "Tizón Gomoso del Tallo del Pepino": {
+        "tipo": "Enfermedad Fúngica",
+        "descripcion": "Enfermedad altamente destructiva causada por el hongo Didymella bryoniae (anamorfo Phoma cucurbitacearum). Afecta tallos, hojas y frutos de todas las cucurbitáceas. Se caracteriza por lesiones acuosas en tallos con exudado gomoso de color marrón rojizo, manchas foliares concéntricas y pudrición interna de frutos (pudrición negra). Puede causar la muerte de la planta y pérdidas significativas en producción y calidad.",
+        "causa": "Hongo Didymella bryoniae (anteriormente Mycosphaerella cucumis, anamorfo Phoma cucurbitacearum). El patógeno sobrevive en semillas infectadas, residuos de cultivo y en el suelo durante varios años.",
+        "transmision": "Las ascosporas sexuales se dispersan por el aire y los conidios asexuales por gotas de agua, herramientas y contacto de trabajadores. Se favorece por alta humedad relativa (4-10 horas de humedad persistente), temperaturas cálidas entre 16-24°C, lluvias frecuentes y/o sobre-riego. El oídio predispone a las cucurbitáceas a esta enfermedad. Las heridas causadas por áfidos y escarabajos del pepino facilitan la entrada del patógeno.",
+        "sintomas": [
+            "Lesiones oscuras, acuosas y hundidas en tallos cerca de los nódulos",
+            "Exudado gomoso de color marrón rojizo en lesiones del tallo",
+            "Manchas circulares marrón-negro en hojas con anillos concéntricos",
+            "Pequeños cuerpos fúngicos negros (picnidios) visibles en tejidos muertos con lupa 10x",
+            "Pudrición interna de frutos (pudrición negra) con estrechamiento de la punta",
+            "Necrosis y muerte de la planta en casos severos"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Usar semilla certificada libre de patógenos o desinfectar con fungicidas orgánicos aprobados",
+                "Implementar rotación de cultivos de al menos 2 años con especies no hospederas",
+                "Eliminar y destruir residuos de cultivo infectados (no compostar a temperatura ambiente)",
+                "Desinfectar invernadero y herramientas entre ciclos",
+                "Evitar condensación en todas las partes de la planta mediante ventilación adecuada",
+                "Controlar áfidos y escarabajos del pepino orgánicamente para evitar heridas",
+                "Aportar silicio o calcio para fortalecer paredes celulares y dificultar penetración fúngica",
+                "Cortar flores a los 2 días de apertura en cultivos entutorados para prevenir infección de frutos"
+            ],
+            "tratamiento": [
+                "Aplicar caldo sulfocálcico cada 7-10 días como fungicida orgánico de contacto",
+                "Aplicar bicarbonato de sodio (5 g/L) con jabón potásico (2 g/L) como fungicida foliar",
+                "Aplicar extracto acuoso de neem (Azadirachta indica) diluido 1:10 como antifúngico y repelente de insectos vectores",
+                "Aplicar purín de cola de caballo (Equisetum arvense) rico en sílice, fortificante y fungicida preventivo",
+                "Aplicar extracto de ajo (Allium sativum) macerado 48 horas, diluido 1:10",
+                "Aplicar extracto de canela (Cinnamomum verum) como potente antifúngico natural",
+                "Aplicar leche diluida (1:9 en agua) como fungicida foliar orgánico",
+                "Aplicar purín de ortiga (Urtica dioica) como bioestimulante que activa las defensas de la planta",
+                "Inocular suelo y aplicar foliar con Trichoderma harzianum como antagonista fúngico",
+                "Aplicar Bacillus subtilis o Bacillus amyloliquefaciens como biocontrolador foliar y de suelo",
+                "Aplicar compost tea (té de compost aerobio) como inoculante de microorganismos benéficos",
+                "Retirar tallos, hojas y frutos severamente afectados y destruirlos (quemar o compostar a >60°C)",
+                "Aplicar ceniza de madera finamente tamizada al suelo y follaje",
+                "Controlar oídio orgánicamente, ya que predispone al tizón gomoso"
+            ],
+            "costo": "Bajo a Moderado"
+        }
+    },
+    "Hoja Saludable de Tomate": {
+        "tipo": "Condición Normal",
+        "descripcion": "Estado fisiológico óptimo del follaje de tomate, caracterizado por un crecimiento vigoroso, coloración verde intenso y uniforme, lámina folial turgente y ausencia de lesiones, manchas o síntomas patológicos. Representa la condición de referencia para evaluar la sanidad del cultivo y es fundamental para el entrenamiento de modelos de detección automática de enfermedades.",
+        "causa": "Desarrollo normal de la planta bajo condiciones adecuadas de nutrición, riego, manejo agronómico y ausencia de patógenos o plagas.",
+        "transmision": "No aplica. La condición saludable se mantiene mediante buenas prácticas agrícolas.",
+        "sintomas": [
+            "Hojas de color verde intenso y uniforme",
+            "Lámina folial turgente, extendida y sin enrollamiento",
+            "Bordes foliares sin necrosis ni clorosis",
+            "Nervaduras bien definidas de color verde claro",
+            "Crecimiento vigoroso y uniforme en el lote",
+            "Ausencia de manchas, agujeros o presencia de plagas"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Mantener una nutrición balanceada con compost maduro, humus de lombriz y biofertilizantes",
+                "Riego adecuado evitando déficit o exceso de humedad; preferir riego por goteo",
+                "Control preventivo de malezas mediante acolchado orgánico y deshierbe manual",
+                "Monitoreo periódico del estado fitosanitario del cultivo",
+                "Usar semilla certificada de alta calidad y variedades adaptadas",
+                "Aplicar biopreparados preventivos como purín de ortiga o compost tea",
+                "Garantizar buena ventilación y espaciamiento adecuado entre plantas"
+            ],
+            "tratamiento": [
+                "No requiere tratamiento; mantener las prácticas culturales óptimas",
+                "Documentar condiciones favorables para replicar en futuros ciclos",
+                "Continuar con el programa de manejo integrado de plagas orgánico (MIPO)"
+            ],
+            "costo": "Nulo"
+        }
+    },
+    "Mancha Gris del Tomate": {
+        "tipo": "Enfermedad Fúngica",
+        "descripcion": "Enfermedad foliar causada por el hongo Stemphylium solani. Produce manchas circulares a irregulares en hojas con centros grisáceos y bordes oscuros. En condiciones favorables puede causar defoliación severa, reduciendo la capacidad fotosintética y el rendimiento del cultivo. Es particularmente problemática en climas cálidos y húmedos.",
+        "causa": "Hongo Stemphylium solani. El patógeno sobrevive en residuos de cultivo infectados y en el suelo como esporas.",
+        "transmision": "Las esporas son dispersadas por el viento, salpicaduras de agua de lluvia o riego, y herramientas contaminadas. Se favorece por temperaturas de 24-30°C, alta humedad relativa y presencia de agua libre en el follaje. El exceso de nitrógeno en el suelo aumenta la susceptibilidad.",
+        "sintomas": [
+            "Manchas circulares a irregulares en hojas con centros grisáceos o parduscos",
+            "Bordes oscuros alrededor de las lesiones",
+            "Lesiones que pueden coalescer y formar áreas necróticas extensas",
+            "Defoliación progresiva en casos severos",
+            "Manchas similares en tallos y pecíolos en etapas avanzadas",
+            "Reducción del área foliar verde y disminución de la fotosíntesis"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Seleccionar variedades de tomate con tolerancia a Stemphylium",
+                "Implementar rotación de cultivos de 2 a 3 años con especies no hospederas",
+                "Eliminar y destruir residuos de cultivo infectados (compostaje térmico o entierro profundo)",
+                "Evitar exceso de nitrógeno; usar compost maduro y abonos orgánicos balanceados",
+                "Aumentar espaciamiento entre plantas para mejorar ventilación",
+                "Evitar riego por aspersión; preferir riego por goteo en horas de la mañana",
+                "Monitorear frecuentemente, especialmente en etapas de desarrollo vegetativo"
+            ],
+            "tratamiento": [
+                "Aplicar caldo sulfocálcico cada 10-15 días como fungicida orgánico de contacto",
+                "Aplicar bicarbonato de sodio (5 g/L) con jabón potásico (2 g/L) como fungicida foliar",
+                "Aplicar purín de cola de caballo (Equisetum arvense) rico en sílice, fortificante y fungicida preventivo",
+                "Aplicar extracto de ajo (Allium sativum) macerado 48 horas, diluido 1:10 como antifúngico natural",
+                "Aplicar extracto de canela (Cinnamomum verum) como potente antifúngico natural",
+                "Aplicar aceite de neem (3-5 mL/L) como antifúngico y repelente",
+                "Aplicar leche diluida (1:9 en agua) como fungicida foliar orgánico",
+                "Aplicar purín de ortiga (Urtica dioica) como bioestimulante que activa las defensas de la planta",
+                "Inocular suelo y aplicar foliar con Trichoderma harzianum como antagonista fúngico",
+                "Aplicar Bacillus subtilis como biocontrolador foliar y de suelo",
+                "Aplicar compost tea (té de compost aerobio) como inoculante de microorganismos benéficos",
+                "Retirar hojas severamente afectadas para reducir fuente de inóculo"
+            ],
+            "costo": "Bajo a Moderado"
+        }
+    },
+    "Mildiu Polvoriento del Tomate": {
+        "tipo": "Enfermedad Fúngica",
+        "descripcion": "Enfermedad foliar causada por hongos del género Oidium (Leveillula taurica u Oidium neolycopersici). Produce un crecimiento velloso blanquecino sobre la superficie de las hojas, como si estuvieran cubiertas de harina o talco. Reduce la fotosíntesis, debilita la planta y puede afectar la calidad y rendimiento de los frutos. Es común en condiciones de alta humedad relativa pero con follaje seco.",
+        "causa": "Hongo Oidium spp. (Leveillula taurica u Oidium neolycopersici). Es un parásito obligado que necesita tejido vivo para sobrevivir. Sobrevive en plantas voluntarias y residuos de cultivo.",
+        "transmision": "Las conidias son dispersadas por el viento y contacto mecánico. Se favorece por temperaturas de 20-27°C, alta humedad relativa (>50%) pero con follaje relativamente seco. Los invernaderos con mala ventilación son particularmente propicios. El exceso de nitrógeno y la sombra aumentan la susceptibilidad.",
+        "sintomas": [
+            "Manchas blanquecinas pulverulentas en el haz de las hojas, como harina o talco",
+            "Crecimiento velloso blanco que puede cubrir toda la lámina folial",
+            "Hojas que se tornan amarillentas, necrosan y caen prematuramente",
+            "En casos severos, crecimiento micelial también en tallos y frutos",
+            "Reducción de la fotosíntesis y debilitamiento general de la planta",
+            "Frutos de menor tamaño y calidad"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Seleccionar variedades de tomate resistentes al mildiu polvoriento",
+                "Garantizar excelente ventilación en invernaderos y campos abiertos",
+                "Evitar densidades de siembra excesivas",
+                "Mantener niveles moderados de nitrógeno; evitar fertilización excesiva",
+                "Eliminar plantas voluntarias y residuos de cultivo que puedan albergar el patógeno",
+                "Monitorear frecuentemente, especialmente en condiciones de alta humedad",
+                "Usar acolchado reflectante para reducir humedad en el microclima del follaje"
+            ],
+            "tratamiento": [
+                "Aplicar bicarbonato de sodio (5 g/L) con jabón potásico (2 g/L) como fungicida foliar orgánico",
+                "Aplicar bicarbonato potásico (10 g/L) como alternativa más eficaz contra esporas",
+                "Aplicar leche diluida (1:9 en agua) como fungicida foliar orgánico; aplicar en días nublados",
+                "Aplicar caldo sulfocálcico cada 7-10 días como fungicida orgánico de contacto",
+                "Aplicar aceite de neem (3-5 mL/L) como asfixiante del patógeno y repelente",
+                "Aplicar purín de cola de caballo (Equisetum arvense) rico en sílice, fortificante y fungicida preventivo",
+                "Aplicar extracto de ajo (Allium sativum) macerado 48 horas, diluido 1:10",
+                "Aplicar peróxido de hidrógeno diluido (10 mL/L) como desinfectante foliar de contacto",
+                "Aplicar purín de ortiga (Urtica dioica) como bioestimulante que fortalece las defensas",
+                "Inocular suelo y aplicar foliar con Trichoderma harzianum como antagonista",
+                "Aplicar Bacillus subtilis como biocontrolador foliar",
+                "Aplicar compost tea (té de compost aerobio) como inoculante de microorganismos benéficos",
+                "Retirar hojas severamente afectadas para reducir fuente de inóculo"
+            ],
+            "costo": "Bajo a Moderado"
+        }
+    },
+    "Moho Foliar del Tomate": {
+        "tipo": "Enfermedad Fúngica",
+        "descripcion": "Enfermedad foliar y de fruto causada por el hongo Botrytis cinerea. Es altamente adaptable y resistente a factores ambientales cambiantes. Produce un micelio grisáceo característico sobre tejidos enfermos, especialmente en condiciones de alta humedad. Puede causar pudrición de flores, frutos y tallos, con pérdidas significativas en producción y calidad. Es una de las enfermedades más destructivas del tomate en invernadero.",
+        "causa": "Hongo Botrytis cinerea. Es un patógeno necrotrofo que ataca tejido débil, herido o senescente. Sobrevive en residuos vegetales y puede persistir como esclerocios en el suelo.",
+        "transmision": "Las esporas son dispersadas por el viento, salpicaduras de agua y contacto. Prefiere invadir heridas abiertas o bolsas de aire en los tejidos. Se favorece por temperaturas de 15-25°C, alta humedad relativa (>90%) y presencia de agua libre. La flor es el punto de entrada más común hacia el fruto.",
+        "sintomas": [
+            "Manchas acuosas y húmedas en hojas, tallos y flores",
+            "Crecimiento de micelio algodonoso de color gris a pardo en tejidos afectados",
+            "Pudrición de flores que se extiende al pedúnculo y fruto",
+            "Frutos con manchas blandas de color marrón claro, cubiertas de micelio gris",
+            "Tallos con lesiones acuosas que pueden causar goteo (gummosis)",
+            "Muerte de brotes terminales y ramas en casos severos"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Garantizar excelente ventilación para reducir humedad en el microclima",
+                "Evitar riego por aspersión; preferir riego por goteo en horas de la mañana",
+                "Eliminar flores y frutos caídos del suelo y del interior del invernadero",
+                "Podar ramas inferiores para mejorar circulación de aire",
+                "Controlar plagas que causan heridas (ácaros, trips, orugas)",
+                "Usar acolchado orgánico para evitar salpicaduras de suelo",
+                "Eliminar residuos vegetales senescentes y enfermos inmediatamente"
+            ],
+            "tratamiento": [
+                "Aplicar caldo sulfocálcico cada 7-10 días como fungicida orgánico de contacto",
+                "Aplicar bicarbonato de sodio (5 g/L) con jabón potásico (2 g/L) como fungicida foliar",
+                "Aplicar aceite de neem (3-5 mL/L) como antifúngico y repelente",
+                "Aplicar extracto de ajo (Allium sativum) macerado 48 horas, diluido 1:10",
+                "Aplicar extracto de canela (Cinnamomum verum) como potente antifúngico natural",
+                "Aplicar leche diluida (1:9 en agua) como fungicida foliar orgánico",
+                "Aplicar purín de cola de caballo (Equisetum arvense) rico en sílice antifúngico",
+                "Aplicar purín de ortiga (Urtica dioica) como bioestimulante que refuerza defensas",
+                "Inocular suelo y aplicar foliar con Trichoderma harzianum como antagonista de Botrytis",
+                "Aplicar Bacillus subtilis como biocontrolador foliar y de suelo",
+                "Aplicar compost tea (té de compost aerobio) como inoculante de microorganismos benéficos",
+                "Retirar flores, frutos y hojas afectados inmediatamente y destruirlos (no compostar a temperatura ambiente)",
+                "Aplicar arcilla de caolín al follaje como barrera física protectora"
+            ],
+            "costo": "Bajo a Moderado"
+        }
+    },
+    "Moho Negro del Tomate": {
+        "tipo": "Enfermedad Fúngica",
+        "descripcion": "Enfermedad de fruto maduro causada por el hongo Alternaria alternata. Es la principal enfermedad de los tomates destinados a industria en regiones tropicales y subtropicales. Produce lesiones negras hundidas en frutos maduros, reduciendo drásticamente su calidad comercial y capacidad de almacenamiento. Está estrechamente relacionada con el tizón temprano (Alternaria solani) que afecta hojas.",
+        "causa": "Hongo Alternaria alternata. El patógeno sobrevive en residuos de cultivo, suelo y semillas. Es un patógeno de debilidad que ataca frutos maduros o plantas estresadas.",
+        "transmision": "Las esporas son dispersadas por el viento, salpicaduras de agua y contacto. Requiere agua libre en la planta para germinar e infectar. Se favorece por condiciones húmedas prolongadas (rocío denso, humedad elevada, lluvias tempranas en otoño), temperaturas cálidas y humedad relativa alta. Los frutos maduros son más susceptibles.",
+        "sintomas": [
+            "Lesiones negras hundidas en frutos maduros, similares a pudrición de flores pero en el extremo del tallo",
+            "Manchas que pueden ser superficiales o penetrar profundamente en la pulpa",
+            "Color negro oscuro que avanza rápidamente en condiciones cálidas y húmedas",
+            "Frutos que se pudren antes y después de la cosecha",
+            "En hojas, manchas oscuras con anillos concéntricos similares al tizón temprano",
+            "Pérdida total de la calidad comercial del fruto afectado"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Seleccionar variedades con tolerancia a Alternaria",
+                "Implementar rotación de cultivos de 2 a 3 años",
+                "Eliminar residuos de cultivo y frutos caídos del suelo",
+                "Cosechar frutos en el momento óptimo de madurez; evitar retrasos",
+                "Manejar adecuadamente la fertilización para evitar estrés nutricional",
+                "Garantizar buena ventilación y reducir humedad en el dosel",
+                "Evitar riego por aspersión excesivo en etapas de maduración"
+            ],
+            "tratamiento": [
+                "Aplicar caldo sulfocálcico cada 10-15 días como fungicida orgánico de contacto",
+                "Aplicar bicarbonato de sodio (5 g/L) con jabón potásico (2 g/L) como fungicida foliar",
+                "Aplicar extracto de ajo (Allium sativum) macerado 48 horas, diluido 1:10",
+                "Aplicar extracto de canela (Cinnamomum verum) como potente antifúngico natural",
+                "Aplicar aceite de neem (3-5 mL/L) como antifúngico y repelente",
+                "Aplicar leche diluida (1:9 en agua) como fungicida foliar orgánico",
+                "Aplicar purín de cola de caballo (Equisetum arvense) rico en sílice antifúngico",
+                "Aplicar purín de ortiga (Urtica dioica) como bioestimulante que refuerza defensas",
+                "Inocular suelo y aplicar foliar con Trichoderma harzianum como antagonista",
+                "Aplicar Bacillus subtilis como biocontrolador foliar y de suelo",
+                "Aplicar compost tea (té de compost aerobio) como inoculante de microorganismos benéficos",
+                "Retirar frutos afectados inmediatamente y destruirlos (no compostar a temperatura ambiente)"
+            ],
+            "costo": "Bajo a Moderado"
+        }
+    },
+    "Tizón Tardío del Tomate": {
+        "tipo": "Enfermedad Fúngica (Oomiceto)",
+        "descripcion": "Enfermedad devastadora causada por el oomiceto Phytophthora infestans. Es la misma enfermedad que causó la Gran Hambruna Irlandesa en papas. Afecta hojas, tallos y frutos de tomate y papa, causando necrosis rápida y muerte de la planta. En condiciones húmedas, produce un micelio blanquecino característico en el envés de las hojas. Puede destruir un cultivo completo en pocos días si no se controla.",
+        "causa": "Oomiceto Phytophthora infestans. Es un parásito obligado que necesita tejido vivo de solanáceas para sobrevivir. Sobrevive en tubérculos de papa, plantas voluntarias de tomate/papa y malezas como la hierba mora (Solanum nigrum).",
+        "transmision": "Las zoosporas y esporangios son dispersadas por el viento, salpicaduras de agua y contacto. Se favorece por temperaturas frescas (18-24°C), alta humedad relativa (>90%) y presencia de agua libre en el follaje. El ciclo de infección puede completarse en 3-5 días en condiciones óptimas. Los períodos de clima fresco y húmedo son los más críticos.",
+        "sintomas": [
+            "Manchas de color verde pardusco en márgenes y puntas de hojas",
+            "Hojas que se vuelven completamente marrones y necrosan",
+            "Micelio blanquecino a gris en el envés de las hojas en condiciones húmedas",
+            "Follaje que se torna marrón, se enrosca y se seca rápidamente",
+            "Manchas arrugadas de color verde grisáceo a marrón oscuro en frutos",
+            "Pulpa del fruto que se endurece bajo las lesiones",
+            "Tallos y ramas con lesiones marrones y cubierta blanca en humedad"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Seleccionar variedades resistentes como 'Magic Mountain', 'Regal Plum', 'Legend', 'Juliet'",
+                "Eliminar plantas voluntarias de tomate, papa y hierba mora en y alrededor del lote",
+                "No usar tubérculos de papa de cosecha anterior como semilla",
+                "Implementar rotación de cultivos de al menos 3 años con especies no hospederas",
+                "Garantizar excelente ventilación y drenaje en el cultivo",
+                "Evitar riego por aspersión; preferir riego por goteo",
+                "Monitorear frecuentemente durante períodos de clima fresco y húmedo",
+                "Usar mallas o coberturas que permitan ventilación pero reduzcan humedad"
+            ],
+            "tratamiento": [
+                "No existe cura biológica eficaz una vez establecida; el control es principalmente preventivo",
+                "Retirar y destruir inmediatamente plantas sintomáticas y las adyacentes (quemar o enterrar profundamente)",
+                "No compostar material vegetal infectado a temperatura ambiente",
+                "Aplicar caldo sulfocálcico cada 7 días como fungicida orgánico de contacto preventivo",
+                "Aplicar fungicidas orgánicos a base de cobre (mezcla bordelesa reducida, oxicloruro de cobre) antes de la aparición de síntomas, especialmente después de lluvias",
+                "Aplicar bicarbonato de sodio (5 g/L) con jabón potásico (2 g/L) como complemento",
+                "Aplicar zeolitas y bicarbonato potásico como alternativas naturales que reducen humedad foliar",
+                "Aplicar extracto de ajo (Allium sativum) macerado 48 horas, diluido 1:10",
+                "Aplicar purín de cola de caballo (Equisetum arvense) rico en sílice antifúngico",
+                "Inocular suelo con Trichoderma harzianum como antagonista",
+                "Aplicar Bacillus subtilis como biocontrolador preventivo",
+                "Aplicar compost tea (té de compost aerobio) como inoculante de microorganismos benéficos",
+                "Desinfectar herramientas con alcohol o hipoclorito diluido entre plantas"
+            ],
+            "costo": "Moderado a Alto"
+        }
+    },
+    "Tizón Temprano del Tomate": {
+        "tipo": "Enfermedad Fúngica",
+        "descripcion": "Enfermedad foliar y de fruto muy común y destructiva causada por el hongo Alternaria solani. Produce manchas características en forma de diana con anillos concéntricos en hojas, tallos y frutos. Puede matar plántulas jóvenes y reducir drásticamente el rendimiento en plantas adultas por defoliación prematura. Es especialmente problemática en ambientes cálidos y húmedos.",
+        "causa": "Hongo Alternaria solani. El patógeno sobrevive en residuos de cultivo infectados, suelo y semillas durante varios años.",
+        "transmision": "Las esporas son dispersadas por el viento, salpicaduras de agua, herramientas contaminadas y contacto. Se favorece por temperaturas de 24-29°C, alta humedad relativa y presencia de agua libre en el follaje. El ciclo de infección puede completarse en 3-5 días. Las plantas jóvenes son más susceptibles.",
+        "sintomas": [
+            "Pequeñas manchas marrones de 4-7 mm en hojas viejas con círculos concéntricos (diana)",
+            "Lesiones que se extienden, se vuelven irregulares o angulares donde tocan las venas",
+            "Halo amarillo alrededor de las lesiones avanzadas",
+            "Defoliación prematura que reduce drásticamente la superficie fotosintética",
+            "Cancros en el cuello de la raíz en plántulas jóvenes",
+            "Manchas negras hundidas de 1-2 cm en la base del cáliz de los frutos",
+            "Lesiones oscuras con anillos concéntricos en tallos"
+        ],
+        "manejo_organico": {
+            "prevencion": [
+                "Seleccionar variedades de tomate con resistencia o tolerancia a Alternaria solani",
+                "Implementar rotación de cultivos de 3 a 4 años con especies no hospederas",
+                "Eliminar y destruir residuos de cultivo infectados (compostaje térmico)",
+                "Usar semilla certificada libre de patógenos o desinfectar con agua caliente (50°C por 25 minutos)",
+                "Aumentar espaciamiento entre plantas para mejorar ventilación",
+                "Evitar riego por aspersión; preferir riego por goteo",
+                "Mantener niveles moderados de nitrógeno con abonos orgánicos balanceados",
+                "Monitorear frecuentemente desde etapas tempranas del cultivo"
+            ],
+            "tratamiento": [
+                "Aplicar caldo sulfocálcico cada 10-15 días como fungicida orgánico de contacto",
+                "Aplicar bicarbonato de sodio (5 g/L) con jabón potásico (2 g/L) como fungicida foliar",
+                "Aplicar extracto de ajo (Allium sativum) macerado 48 horas, diluido 1:10",
+                "Aplicar extracto de canela (Cinnamomum verum) como potente antifúngico natural",
+                "Aplicar aceite de neem (3-5 mL/L) como antifúngico y repelente",
+                "Aplicar leche diluida (1:9 en agua) como fungicida foliar orgánico",
+                "Aplicar purín de cola de caballo (Equisetum arvense) rico en sílice antifúngico",
+                "Aplicar purín de ortiga (Urtica dioica) como bioestimulante que refuerza defensas",
+                "Aplicar extracto de estramonio (Datura stramonium) como fungicida natural potente",
+                "Inocular suelo y aplicar foliar con Trichoderma harzianum como antagonista",
+                "Aplicar Bacillus subtilis como biocontrolador foliar y de suelo",
+                "Aplicar compost tea (té de compost aerobio) como inoculante de microorganismos benéficos",
+                "Aplicar bentonita orgánica (BENTOBIO) para absorber esporas y prevenir proliferación",
+                "Aplicar quitosano (CHITOPROTECT) como inductor de resistencia sistémica",
+                "Retirar hojas, tallos y frutos severamente afectados para reducir inóculo"
+            ],
+            "costo": "Bajo a Moderado"
+        }
+    }
+}
